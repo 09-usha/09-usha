@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Usha Sree! 👋
 
-<!--
-**09-usha/09-usha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I'm a student passionate about technology, creativity, and learning new skills. I enjoy exploring different areas of computer science and building projects that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Learning
+- Python programming
+- Software Development fundamentals
+- Git and GitHub
+- problem-solving skills
+
+### Technologies & Tools
+- Python
+- Streamlit
+- GitHub
+
+### 🚀 Projects
+- File Encryption & Decryption – A secure file encryption application.
+
+###  Connect with Me
+- GitHub: [@09-usha](https://github.com/09-usha)
+
+---
+
+*Always learning, always building.* 
+
