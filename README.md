@@ -15,8 +15,16 @@ I'm a student passionate about technology, creativity, and learning new skills. 
 - Streamlit
 - GitHub
 
-### 🚀 Projects
+### 🚀My Projects
 - File Encryption & Decryption – A secure file encryption application.
+
+### 🔐 File Encryption & Decryption
+
+A Python-based application for secure file encryption and decryption using AES-256-GCM.
+
+**Technologies:** Python, Streamlit, Cryptography
+
+[View Project](https://github.com/09-usha/file-encryption-decryption)
 
 ###  Connect with Me
 - GitHub: [@09-usha](https://github.com/09-usha)
